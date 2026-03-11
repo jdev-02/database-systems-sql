@@ -1,0 +1,43 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ER Design Diagrams Lab 2" id="7AEC3A8A-13A3-4FCB-E306-00D38D27250D" version="3.5">
+<createdBy>jgooh</createdBy>
+<createdTime>2026-01-13 03:39:26 UTC</createdTime>
+<ownerDesignName>ER Design Diagrams Lab 2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>7AEC3A8A-13A3-4FCB-E306-00D38D27250D</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6A449CDB-1892-B3D7-BF27-20D22567FE97">
+<designStoragePath>C:\DBP-e14-Oracle-QACS-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="F4DAD308-5492-DA8A-B099-C8D3EED8041A">
+<designStoragePath>C:\DBP-e15-Oracle-Cape-Codd-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="EA21AA3F-074F-5A5A-2DBE-020AEE089BE1">
+<designStoragePath>C:\DBP-e15-Oracle-MDC-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="ECD6DDE6-9D1B-AE7E-0A18-DCDA635F4AAF">
+<designStoragePath>C:\DBP-e15-Oracle-MDC-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="0F2EC084-7705-BF69-4D6A-FDE1C42817DE">
+<designStoragePath>C:\DBP-e15-Oracle-MDC-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="66CAFBA4-D39B-650D-340F-65AF16530094">
+<designStoragePath>C:\DBP-e15-Oracle-MI-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="C10F4221-A0DA-1050-5684-FF4257490E47">
+<designStoragePath>C:\DBP-e15-Oracle-VRG-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6653BD2C-12D9-B924-CB26-CAADA29D6240">
+<designStoragePath>C:\DBP-e15-Oracle-Cape-Codd-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="5E6D0018-4B16-61F7-825A-BD393E18773C">
+<designStoragePath>C:\DBP-e15-Oracle-MDC-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="87AADBB2-4F47-C11D-A8A7-B95E7E668407">
+<designStoragePath>C:\DBP-e15-Oracle-MI-CH02-Create-Tables</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="47EF3049-45EA-B2F3-3989-E8B8938C6A32">
+<designStoragePath>C:\DBP-e15-Oracle-VRG-Create-Tables</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

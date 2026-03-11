@@ -1,0 +1,40 @@
+SELECT * FROM AUTHOR;
+SELECT * FROM BOOK;
+SELECT * FROM BOOK_AUTHOR; 
+--joins book and author
+SELECT * FROM COUNTRY;
+SELECT * FROM BOOK_FORMAT_PRICE;
+--joins book format and price
+SELECT * FROM BOOK_SUBJECT;
+--joins book and subject
+SELECT * FROM GENRE;
+SELECT * FROM PUBLISHER;
+SELECT * FROM SUBJECT;
+
+--query showing infrmation without IDs
+SELECT 
+    b.title AS "Book Title",
+    a.author_name AS "Author",
+    c1.country_name AS "Author Nationality",
+    b.pages AS "Pages",
+    b.thickness AS "Thickness",
+    p.publisher_name AS "Publisher",
+    c2.country_name AS "Publisher Country",
+    g.genre_name AS "Genre",
+    LISTAGG(s.subject_name, ', ') WITHIN GROUP (ORDER BY s.subject_name) AS "Subjects",
+    LISTAGG(fp.format || ' ($' || fp.price || ')', ', ') 
+        WITHIN GROUP (ORDER BY fp.format) AS "Available Formats"
+FROM book b
+INNER JOIN BOOK_AUTHOR ba ON b.book_id = ba.book_id
+INNER JOIN AUTHOR a ON ba.author_id = a.author_id
+INNER JOIN COUNTRY c1 ON a.author_nationality_fk = c1.country_id
+INNER JOIN PUBLISHER p ON b.publisher_id = p.publisher_id
+INNER JOIN COUNTRY c2 ON p.country_id = c2.country_id
+INNER JOIN GENRE g ON b.genre_id = g.genre_id
+LEFT JOIN BOOK_SUBJECT bs ON b.book_id = bs.book_id
+LEFT JOIN SUBJECT s ON bs.subject_id = s.subject_id
+LEFT JOIN BOOK_FORMAT_PRICE fp ON b.book_id = fp.book_id
+GROUP BY 
+    b.title, a.author_name, c1.country_name, b.pages, b.thickness,
+    p.publisher_name, c2.country_name, g.genre_name
+ORDER BY b.title;
